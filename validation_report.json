@@ -1,0 +1,46 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Deposit 0.5 ETH",
+      "status": "pass",
+      "detail": "Tx hash: 0x1d7052d10087d53dcbef20047391cdf0012083cd6785d9ea3b1a8141dcb5502f"
+    },
+    {
+      "test": "Deposit indexed by API",
+      "status": "pass",
+      "detail": "Balance: 0.5 ETH"
+    },
+    {
+      "test": "Submit valid intent",
+      "status": "pass",
+      "detail": "Intent ID: 84ef734d-f6df-463b-aa8e-240bbb3306ce"
+    },
+    {
+      "test": "Reject invalid intent (insufficient balance)",
+      "status": "pass",
+      "detail": "Correctly rejected with 400"
+    },
+    {
+      "test": "Relayer processes batch",
+      "status": "pass",
+      "detail": "Batch count: 1"
+    },
+    {
+      "test": "Intent status updated to batched/committed",
+      "status": "pass",
+      "detail": "Status: batched"
+    },
+    {
+      "test": "Batches endpoint returns data",
+      "status": "pass",
+      "detail": "Found 1 batch(es)"
+    },
+    {
+      "test": "Batch detail endpoint returns data",
+      "status": "pass",
+      "detail": "Batch index: 0, Intents: 1"
+    }
+  ]
+}
