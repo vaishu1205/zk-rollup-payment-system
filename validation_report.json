@@ -15,7 +15,7 @@
     {
       "test": "Submit valid intent",
       "status": "pass",
-      "detail": "Intent ID: 84ef734d-f6df-463b-aa8e-240bbb3306ce"
+      "detail": "Intent ID: 0946cf05-5cce-44b8-9c18-50ca78c7e529"
     },
     {
       "test": "Reject invalid intent (insufficient balance)",
